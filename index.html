@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sojib — Personal portfolio website." />
+  <title>Sojib | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="bg-glow glow-one"></div><div class="bg-glow glow-two"></div>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">SOJIB<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a><a href="#about">About</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1>Hi, I'm <span class="gradient-text">Sojib.</span><br>Creative mind.<br><span class="outline-text">Digital creator.</span></h1>
+        <p class="hero-desc">I'm a CST student passionate about web development, Python and graphic design. I enjoy turning ideas into clean, useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore My Work <span>↗</span></a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-meta"><div><strong>04+</strong><span>Core skills</span></div><i></i><div><strong>Always</strong><span>Learning & building</span></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="photo-card">
+          <div class="photo-top"><span>PROFILE / 001</span><span class="live-dot"></span></div>
+          <img src="profile.jpg" alt="Sojib profile portrait" class="profile-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><span>YOUR<br>PHOTO</span><small>Add profile.jpg</small></div>
+          <div class="photo-bottom"><span>SOJIB</span><span>CREATIVE DEVELOPER</span></div>
+        </div>
+        <div class="floating-tag tag-code"><span>⌘</span> CODE</div>
+        <div class="floating-tag tag-design"><span>✳</span> DESIGN</div>
+        <div class="hero-index">01 <span>—</span> 05</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About <span class="gradient-text">Me</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">Curious by nature. Creative by choice. <span>I believe great digital work happens when thoughtful design meets practical technology.</span></p>
+        <div class="about-detail"><p>I'm Sojib, a Computer Science & Technology (CST) student. I'm building my skills in front-end development, Python programming and visual design. This portfolio is my space to share what I'm learning and creating.</p><p class="muted">Currently focused on improving my skills, building real projects and exploring new ideas.</p><a class="text-link" href="#contact">Let's connect <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I WORK WITH</p><h2>My <span class="gradient-text">Skills</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><div><h3>HTML & CSS</h3><p>Responsive layouts, clean structure and modern styling.</p></div><span class="skill-number">01</span></article>
+        <article class="skill-card"><div class="skill-icon">JS</div><div><h3>JavaScript</h3><p>Interactive elements and dynamic web experiences.</p></div><span class="skill-number">02</span></article>
+        <article class="skill-card"><div class="skill-icon">Py</div><div><h3>Python</h3><p>Programming fundamentals, logic and problem solving.</p></div><span class="skill-number">03</span></article>
+        <article class="skill-card"><div class="skill-icon">✳</div><div><h3>Graphic Design</h3><p>Creative visuals, social media graphics and branding.</p></div><span class="skill-number">04</span></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Featured <span class="gradient-text">Projects</span></h2></div>
+      <div class="projects-grid">
+        <article class="project-card project-one"><div class="project-art art-web"><span>WEB</span><b>01</b><div class="art-window"><i></i><i></i><i></i><div></div><div></div></div></div><div class="project-info"><div><h3>Personal Portfolio</h3><p>Responsive personal website</p></div><span class="project-arrow">↗</span></div><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="project-card"><div class="project-art art-design"><span>VISUAL</span><b>02</b><div class="design-shape shape-one"></div><div class="design-shape shape-two"></div><strong>CREATE<br>MORE.</strong></div><div class="project-info"><div><h3>Creative Designs</h3><p>Graphic design showcase</p></div><span class="project-arrow">↗</span></div><div class="tags"><span>Graphic Design</span><span>Branding</span></div></article>
+        <article class="project-card"><div class="project-art art-python"><span>PYTHON</span><b>03</b><pre>&gt;&gt;&gt; idea = "create"<br>&gt;&gt;&gt; print(idea)<br><em>create</em><br><i># keep learning</i></pre></div><div class="project-info"><div><h3>Python Practice</h3><p>Programming exercises</p></div><span class="project-arrow">↗</span></div><div class="tags"><span>Python</span><span>Programming</span></div></article>
+      </div>
+      <p class="project-note">These are starter showcase cards. Replace them with screenshots, descriptions and links to your real projects as you build them.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make something<br><span class="gradient-text">meaningful.</span></h2>
+        <p class="contact-desc">Have an idea, opportunity or just want to say hello? My inbox is open.</p>
+        <a class="btn btn-primary" href="mailto:your-email@example.com">Email Me <span>↗</span></a>
+        <div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container"><a class="logo" href="#home">SOJIB<span>.</span></a><p>Designed & built with curiosity.</p><span>© <span id="year"></span> Sojib</span></footer>
+</body>
+</html>
